@@ -1,0 +1,18 @@
+{
+  "name": "melaju.run",
+  "short_name": "melaju",
+  "description": "Temukan lomba lari, daftar, dan bawa tiket race pack di satu tempat.",
+  "start_url": "/home",
+  "display": "standalone",
+  "background_color": "#09090C",
+  "theme_color": "#09090C",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/images/melaju-icon.png",
+      "sizes": "2034x1147",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

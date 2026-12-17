@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Ilustrasi suasana Merbabu Sky Trail">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132232"/>
+      <stop offset="56%" stop-color="#11151E"/>
+      <stop offset="100%" stop-color="#09090C"/>
+    </linearGradient>
+    <radialGradient id="sky3" cx="68%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#9CD8FF" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#70E6AC" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#09090C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="640" fill="url(#bg3)"/>
+  <rect width="800" height="640" fill="url(#sky3)"/>
+  <path d="M0 440 L180 280 L340 370 L530 185 L710 315 L800 250 L800 640 L0 640 Z" fill="#171B24" opacity="0.9"/>
+  <path d="M0 510 L210 350 L390 430 L585 260 L800 395 L800 640 L0 640 Z" fill="#0F1117"/>
+  <path d="M60 560 C 210 470, 320 435, 420 390 C 510 350, 560 285, 620 262" fill="none" stroke="#FF5365" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+  <path d="M60 560 C 210 470, 320 435, 420 390 C 510 350, 560 285, 620 262" fill="none" stroke="#FAFAFC" stroke-width="2" stroke-dasharray="6 10" opacity="0.4"/>
+</svg>

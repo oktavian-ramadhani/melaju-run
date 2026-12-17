@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Ilustrasi suasana Solo Pagi 5K">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E161E"/>
+      <stop offset="48%" stop-color="#19131C"/>
+      <stop offset="100%" stop-color="#09090C"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="76%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#FF7B54" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#FF5365" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#09090C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="640" fill="url(#bg)"/>
+  <rect width="800" height="640" fill="url(#sun)"/>
+  <path d="M-40 520 C 160 440, 320 470, 520 330 C 640 245, 740 215, 860 190" fill="none" stroke="#FF5365" stroke-width="14" stroke-linecap="round" opacity="0.28"/>
+  <path d="M-40 564 C 175 480, 345 508, 545 368 C 665 282, 760 250, 860 228" fill="none" stroke="#FFD17C" stroke-width="6" stroke-linecap="round" opacity="0.26"/>
+  <path d="M-40 606 C 195 524, 370 546, 568 410 C 685 330, 775 296, 860 272" fill="none" stroke="#FAFAFC" stroke-width="2" stroke-dasharray="10 12" opacity="0.18"/>
+</svg>

@@ -1,0 +1,17 @@
+/target
+/node_modules
+/.git
+/.cargo
+/.venv-rembg
+/.agents
+/.github
+/dist
+/storage
+/tests
+/public/build
+/public/hot
+.env
+melaju logo.png
+2melaju logo.png
+*.zip
+*.log

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Ilustrasi suasana TESTRUN2027 Bandung">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#28121B"/>
+      <stop offset="52%" stop-color="#14141F"/>
+      <stop offset="100%" stop-color="#09090C"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="24%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#FF5365" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#9CD8FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#09090C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="640" fill="url(#bg2)"/>
+  <rect width="800" height="640" fill="url(#glow2)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-30 460 Q 170 300 350 380 T 840 210" stroke="#FF5365" stroke-width="16" opacity="0.32"/>
+    <path d="M-30 496 Q 170 336 350 416 T 840 246" stroke="#9CD8FF" stroke-width="5" opacity="0.24"/>
+    <path d="M-30 532 Q 170 372 350 452 T 840 282" stroke="#70E6AC" stroke-width="3" stroke-dasharray="8 12" opacity="0.26"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+:root {
+  --canvas: #09090c;
+  --surface: #17171c;
+  --raised: #24242c;
+  --border: rgba(250, 250, 252, 0.1);
+  --border-strong: rgba(250, 250, 252, 0.18);
+
+  --ink: #fafafc;
+  --muted: #b7b7c2;
+  --accent: #ff5365;
+  --accent-hover: #ff6b7b;
+  --on-accent: #16090c;
+
+  --success: #70e6ac;
+  --success-bg: rgba(112, 230, 172, 0.14);
+  --pending: #ffd17c;
+  --pending-bg: rgba(255, 209, 124, 0.14);
+  --danger: #ff8793;
+  --danger-bg: rgba(255, 135, 147, 0.16);
+  --focus: #9cd8ff;
+
+  --font-display: "Manrope", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-ui: "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  --gutter: clamp(16px, 5vw, 24px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --radius-photo: 28px;
+  --radius-card: 22px;
+  --radius-input: 16px;
+  --radius-sheet: 30px;
+  --radius-dock: 999px;
+  --radius-sidebar: 28px;
+  --radius-pill: 999px;
+  --sidebar-track: 280px;
+}
